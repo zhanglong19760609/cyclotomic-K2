@@ -1,0 +1,7 @@
+PACKAGE CHECKSUMS PASS
+COVERAGE 11 PASS 131 layers, 1280 prime ideals; low cycles 434269
+COVERAGE 8 PASS 14 layers
+COVERAGE 9 PASS 40 layers
+COVERAGE 12 PASS 4 layers
+COVERAGE: all 189 reconstructed descent layers; all finite ranges covered.
+Coverage-only check, not a computational proof replay.

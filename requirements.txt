@@ -1,0 +1,4 @@
+# Replay needs SymPy; NumPy is imported by legacy m=15,20 modules and needed
+# for optional witness generation. No PARI/GP or internet access at replay.
+sympy>=1.13,<2
+numpy>=1.26,<3

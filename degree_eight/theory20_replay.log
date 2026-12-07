@@ -1,0 +1,4 @@
+units 20 det interval -0.9297029124300923 -0.9234255224372284 G upper 6.049599225854776 G chosen 7
+residue 20 B_res 90085 total points 177621
+finite check 20 range 1154 90085 records 1071 witnesses 4049 failures []
+DEGREE EIGHT THEORY VERIFIED 20 Q 1154

@@ -1,0 +1,219 @@
+INVENTORY 11 11 1
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+INVENTORY 11 23 10
+INVENTORY 11 67 10
+INVENTORY 11 89 10
+INVENTORY 11 199 10
+INVENTORY 11 243 2
+INVENTORY 11 331 10
+INVENTORY 11 353 10
+INVENTORY 11 397 10
+INVENTORY 11 419 10
+INVENTORY 11 463 10
+INVENTORY 11 617 10
+INVENTORY 11 661 10
+INVENTORY 11 683 10
+INVENTORY 11 727 10
+INVENTORY 11 859 10
+INVENTORY 11 881 10
+INVENTORY 11 947 10
+INVENTORY 11 991 10
+INVENTORY 11 1013 10
+INVENTORY 11 1024 1
+INVENTORY 11 1123 10
+INVENTORY 11 1277 10
+INVENTORY 11 1321 10
+INVENTORY 11 1409 10
+INVENTORY 11 1453 10
+INVENTORY 11 1607 10
+INVENTORY 11 1783 10
+INVENTORY 11 1849 5
+INVENTORY 11 1871 10
+INVENTORY 11 2003 10
+INVENTORY 11 2069 10
+INVENTORY 11 2113 10
+INVENTORY 11 2179 10
+INVENTORY 11 2267 10
+INVENTORY 11 2311 10
+INVENTORY 11 2333 10
+INVENTORY 11 2377 10
+INVENTORY 11 2399 10
+INVENTORY 11 2531 10
+INVENTORY 11 2663 10
+INVENTORY 11 2707 10
+INVENTORY 11 2729 10
+INVENTORY 11 2861 10
+INVENTORY 11 2927 10
+INVENTORY 11 2971 10
+INVENTORY 11 3037 10
+INVENTORY 11 3125 2
+INVENTORY 11 3169 10
+INVENTORY 11 3191 10
+INVENTORY 11 3257 10
+INVENTORY 11 3301 10
+INVENTORY 11 3323 10
+INVENTORY 11 3389 10
+INVENTORY 11 3433 10
+INVENTORY 11 3499 10
+INVENTORY 11 3631 10
+INVENTORY 11 3697 10
+INVENTORY 11 3719 10
+INVENTORY 11 3851 10
+INVENTORY 11 3917 10
+INVENTORY 11 4027 10
+INVENTORY 11 4049 10
+INVENTORY 11 4093 10
+INVENTORY 11 4159 10
+INVENTORY 11 4357 10
+INVENTORY 11 4423 10
+INVENTORY 11 4621 10
+INVENTORY 11 4643 10
+INVENTORY 11 4951 10
+LAYER 11 4951 PASS
+LAYER 11 4643 PASS
+LAYER 11 4621 PASS
+LAYER 11 4423 PASS
+LAYER 11 4357 PASS
+LAYER 11 4159 PASS
+LAYER 11 4093 PASS
+LAYER 11 4049 PASS
+LAYER 11 4027 PASS
+LAYER 11 3917 PASS
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+LAYER 11 3851 PASS
+LAYER 11 3719 PASS
+LAYER 11 3697 PASS
+LAYER 11 3631 PASS
+LAYER 11 3499 PASS
+LAYER 11 3433 PASS
+LAYER 11 3389 PASS
+LAYER 11 3323 PASS
+LAYER 11 3301 PASS
+LAYER 11 3257 PASS
+LAYER 11 3191 PASS
+LAYER 11 3169 PASS
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+LAYER 11 3125 PASS
+LAYER 11 3037 PASS
+LAYER 11 2971 PASS
+LAYER 11 2927 PASS
+LAYER 11 2861 PASS
+LAYER 11 2729 PASS
+LAYER 11 2707 PASS
+LAYER 11 2663 PASS
+LAYER 11 2531 PASS
+LAYER 11 2399 PASS
+LAYER 11 2377 PASS
+LAYER 11 2333 PASS
+LAYER 11 2311 PASS
+LAYER 11 2267 PASS
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+LAYER 11 2179 PASS
+LAYER 11 2113 PASS
+LAYER 11 2069 PASS
+LAYER 11 2003 PASS
+LAYER 11 1871 PASS
+LAYER 11 1849 PASS
+LAYER 11 1783 PASS
+LAYER 11 1607 PASS
+LAYER 11 1453 PASS
+LAYER 11 1409 PASS
+LAYER 11 1321 PASS
+LAYER 11 1277 PASS
+LAYER 11 1123 PASS
+LAYER 11 1024 PASS
+LAYER 11 1024 PASS
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+LAYER 11 1013 PASS
+LAYER 11 991 PASS
+LAYER 11 947 PASS
+LAYER 11 881 PASS
+LAYER 11 859 PASS
+LAYER 11 727 PASS
+LAYER 11 683 PASS
+LAYER 11 661 PASS
+LAYER 11 617 PASS
+LAYER 11 463 PASS
+LAYER 11 419 PASS
+LAYER 11 397 PASS
+LAYER 11 353 PASS
+LAYER 11 331 PASS
+LAYER 11 243 PASS
+LAYER 11 199 PASS
+LAYER 11 89 PASS
+LAYER 11 67 PASS
+LAYER 11 23 PASS
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+LAYER 11 23 PASS

@@ -1,0 +1,367 @@
+PACKAGE CHECKSUMS PASS
+
+RUN z11_historical verify_all.py
+PASS: C2 alternative, C9/C10 arithmetic, Tables 5/6 inventories. No C8, C7 or layer relations verified by this script.
+Tail intervals: 47 elapsed: 0.011
+PASS: 22515 orbit records, 97240 prime-index requirements; seconds 0.652
+PASS: 4096 boxes, 65536 vertices; max vertex value <= 1.840552270076; seconds 0.424
+PASS: 22 exact Steinberg identities; SNF 1^15,50; Y45 generates quotient
+PASS: all independent replacement components. NOT VERIFIED: complete descent and other-field theoretical inputs.
+
+RUN z11_high rebuild_high_layers.py
+C8 replacement: PASS 20736 cells 331776 vertices; G_max <= 1.761152055767 < 177/100
+Uniform arithmetic cutoff: PASS at q >= 4957
+PASS: proved individual norm layers: 61 prime ideals: 610 prime-index tests: 227
+UNCERTIFIED high layers: [10253]
+Remaining layers in [12,10254): 70 prime ideals: 670
+
+RUN z11_high endpoint.py
+PASS endpoint 10253 reps 10252 cycles 10252 multipliers 3
+
+RUN finite_layers theory_small.py
+COVER 5 4 cells G upper 1.118033988752 G used 9/8
+ARITHMETIC 5 PASS Q 11
+TAIL 5 from 21 until 4096 intervals 18 analytic thereafter
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+RESIDUE 5 2 orbits 4 prime-index requirements
+THEORY VERIFIED 5 Q 11 B_res 11
+COVER 7 16 cells G upper 1.390319349657104 G used 7/5
+ARITHMETIC 7 PASS Q 71
+TAIL 7 from 626 until 262144 intervals 25 analytic thereafter
+RESIDUE 7 16 orbits 49 prime-index requirements
+THEORY VERIFIED 7 Q 71 B_res 71
+COVER 8 4 cells G upper 1.414213562376 G used 283/200
+ARITHMETIC 8 PASS Q 215
+TAIL 8 from 215 until 4096 intervals 11 analytic thereafter
+RESIDUE 8 0 orbits 0 prime-index requirements
+THEORY VERIFIED 8 Q 215 B_res 215
+COVER 9 16 cells G upper 1.663541895951933 G used 17/10
+ARITHMETIC 9 PASS Q 1504
+TAIL 9 from 3149 until 262144 intervals 11 analytic thereafter
+RESIDUE 9 70 orbits 211 prime-index requirements
+THEORY VERIFIED 9 Q 1504 B_res 182
+COVER 12 4 cells G upper 1.224744871394 G used 49/40
+ARITHMETIC 12 PASS Q 37
+TAIL 12 from 37 until 4096 intervals 15 analytic thereafter
+RESIDUE 12 0 orbits 0 prime-index requirements
+THEORY VERIFIED 12 Q 37 B_res 37
+
+RUN finite_layers rebuild_layers.py --m 8
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 8 193
+VERIFIED LAYER 8 169
+VERIFIED LAYER 8 137
+VERIFIED LAYER 8 121
+VERIFIED LAYER 8 113
+VERIFIED LAYER 8 97
+VERIFIED LAYER 8 89
+VERIFIED LAYER 8 73
+VERIFIED LAYER 8 49
+VERIFIED LAYER 8 41
+VERIFIED LAYER 8 25
+VERIFIED LAYER 8 17
+VERIFIED LAYER 8 9
+VERIFIED LAYER 8 2
+REPLAY SUMMARY 8 certified 14 of 14 cycles 1912 unresolved [] conditional manageable bound 2
+
+RUN finite_layers rebuild_layers.py --m 9
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 9 1459
+VERIFIED LAYER 9 1423
+VERIFIED LAYER 9 1297
+VERIFIED LAYER 9 1279
+VERIFIED LAYER 9 1171
+VERIFIED LAYER 9 1153
+VERIFIED LAYER 9 1117
+VERIFIED LAYER 9 1063
+VERIFIED LAYER 9 1009
+VERIFIED LAYER 9 991
+VERIFIED LAYER 9 937
+VERIFIED LAYER 9 919
+VERIFIED LAYER 9 883
+VERIFIED LAYER 9 829
+VERIFIED LAYER 9 811
+VERIFIED LAYER 9 757
+VERIFIED LAYER 9 739
+VERIFIED LAYER 9 631
+VERIFIED LAYER 9 613
+VERIFIED LAYER 9 577
+VERIFIED LAYER 9 541
+VERIFIED LAYER 9 523
+VERIFIED LAYER 9 487
+VERIFIED LAYER 9 433
+VERIFIED LAYER 9 397
+VERIFIED LAYER 9 379
+VERIFIED LAYER 9 343
+VERIFIED LAYER 9 307
+VERIFIED LAYER 9 289
+VERIFIED LAYER 9 271
+VERIFIED LAYER 9 199
+VERIFIED LAYER 9 181
+VERIFIED LAYER 9 163
+VERIFIED LAYER 9 127
+VERIFIED LAYER 9 109
+VERIFIED LAYER 9 73
+VERIFIED LAYER 9 64
+VERIFIED LAYER 9 37
+VERIFIED LAYER 9 19
+VERIFIED LAYER 9 3
+REPLAY SUMMARY 9 certified 40 of 40 cycles 62210 unresolved [] conditional manageable bound 2
+
+RUN finite_layers rebuild_layers.py --m 12
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 12 25
+VERIFIED LAYER 12 13
+VERIFIED LAYER 12 9
+VERIFIED LAYER 12 4
+REPLAY SUMMARY 12 certified 4 of 4 cycles 83 unresolved [] conditional manageable bound 2
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 23 --verify-max 2069
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 2069
+VERIFIED LAYER 11 2003
+VERIFIED LAYER 11 1871
+VERIFIED LAYER 11 1849
+VERIFIED LAYER 11 1783
+VERIFIED LAYER 11 1607
+VERIFIED LAYER 11 1453
+VERIFIED LAYER 11 1409
+VERIFIED LAYER 11 1321
+VERIFIED LAYER 11 1277
+VERIFIED LAYER 11 1123
+VERIFIED LAYER 11 1024
+VERIFIED LAYER 11 1013
+VERIFIED LAYER 11 991
+VERIFIED LAYER 11 947
+VERIFIED LAYER 11 881
+VERIFIED LAYER 11 859
+VERIFIED LAYER 11 727
+VERIFIED LAYER 11 683
+VERIFIED LAYER 11 661
+VERIFIED LAYER 11 617
+VERIFIED LAYER 11 463
+VERIFIED LAYER 11 419
+VERIFIED LAYER 11 397
+VERIFIED LAYER 11 353
+VERIFIED LAYER 11 331
+VERIFIED LAYER 11 243
+VERIFIED LAYER 11 199
+VERIFIED LAYER 11 89
+VERIFIED LAYER 11 67
+VERIFIED LAYER 11 23
+REPLAY SUMMARY 11 certified 31 of 69 cycles 80465 unresolved [2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 2113 --verify-max 2861
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 2861
+VERIFIED LAYER 11 2729
+VERIFIED LAYER 11 2707
+VERIFIED LAYER 11 2663
+VERIFIED LAYER 11 2531
+VERIFIED LAYER 11 2399
+VERIFIED LAYER 11 2377
+VERIFIED LAYER 11 2333
+VERIFIED LAYER 11 2311
+VERIFIED LAYER 11 2267
+VERIFIED LAYER 11 2179
+VERIFIED LAYER 11 2113
+REPLAY SUMMARY 11 certified 12 of 69 cycles 78430 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 2927 --verify-max 3323
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 3323
+VERIFIED LAYER 11 3301
+VERIFIED LAYER 11 3257
+VERIFIED LAYER 11 3191
+VERIFIED LAYER 11 3169
+VERIFIED LAYER 11 3125
+VERIFIED LAYER 11 3037
+VERIFIED LAYER 11 2971
+VERIFIED LAYER 11 2927
+REPLAY SUMMARY 11 certified 9 of 69 cycles 84876 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 3389 --verify-max 3917
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 3917
+VERIFIED LAYER 11 3851
+VERIFIED LAYER 11 3719
+VERIFIED LAYER 11 3697
+VERIFIED LAYER 11 3631
+VERIFIED LAYER 11 3499
+VERIFIED LAYER 11 3433
+VERIFIED LAYER 11 3389
+REPLAY SUMMARY 11 certified 8 of 69 cycles 72754 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 4027 --verify-max 4621
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 4621
+VERIFIED LAYER 11 4423
+VERIFIED LAYER 11 4357
+VERIFIED LAYER 11 4159
+VERIFIED LAYER 11 4093
+VERIFIED LAYER 11 4049
+VERIFIED LAYER 11 4027
+REPLAY SUMMARY 11 certified 7 of 69 cycles 84018 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4643, 4951] conditional manageable bound 4952
+
+RUN finite_layers rebuild_layers.py --m 11 --verify-min 4643 --verify-max 4951
+[local-workspace]/.venv/lib/python3.14/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 4951
+VERIFIED LAYER 11 4643
+REPLAY SUMMARY 11 certified 2 of 69 cycles 33726 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621] conditional manageable bound 4622
+COVERAGE 11 PASS 131 layers, 1280 prime ideals; low cycles 434269
+COVERAGE 8 PASS 14 layers
+COVERAGE 9 PASS 40 layers
+COVERAGE 12 PASS 4 layers
+COVERAGE: all 189 reconstructed descent layers; all finite ranges covered.
+
+RUN degree_eight verify_degree_eight_theory.py --m 15
+units 15 det interval -0.5854218444396321 -0.5808759673521697 G upper 5.077036548492974 G chosen 7
+residue 15 B_res 46150 total points 359821
+finite check 15 range 848 46150 records 581 witnesses 2434 failures []
+DEGREE EIGHT THEORY VERIFIED 15 Q 848
+
+RUN degree_eight verify_degree_eight_theory.py --m 20
+units 20 det interval -0.9297029124300923 -0.9234255224372284 G upper 6.049599225854776 G chosen 7
+residue 20 B_res 90085 total points 177621
+finite check 20 range 1154 90085 records 1071 witnesses 4049 failures []
+DEGREE EIGHT THEORY VERIFIED 20 Q 1154
+
+RUN degree_eight verify_results.py
+DESCENT VERIFIED 15 Q 848 B 2 layers 23 units 210
+TERMINAL VERIFIED 15 SNF [1, 1, 1, 1, 1, 1, 2] generator check
+DESCENT VERIFIED 20 Q 1154 B 2 layers 28 units 140
+TERMINAL VERIFIED 20 SNF [1, 1, 1, 1, 1, 1, 5] generator check
+
+RUN degree_eight verify_family_gro.py
+3 Gro 20 Q 4 ratio 5.0
+4 Gro 26 Q 3 ratio 8.6667
+5 Gro 986 Q 11 ratio 89.6364
+7 Gro 113156 Q 71 ratio 1593.7465
+8 Gro 2019 Q 215 ratio 9.3907
+9 Gro 132519 Q 1504 ratio 88.111
+11 Gro 7474790591 Q 10254 ratio 728963.389
+12 Gro 1136 Q 37 ratio 30.7027
+15 Gro 6146368 Q 848 ratio 7248.0755
+20 Gro 19425557 Q 1154 ratio 16833.2383
+
+PASS: all computational components in this manifest replayed; mathematical prerequisites remain those stated in README.md and manuscript.

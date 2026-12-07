@@ -1,0 +1,74 @@
+{
+  "manuscript": "CM_tame_kernel_full_v2_46",
+  "kind": "replacement computational certificate archive",
+  "coverage": {
+    "z11": {
+      "uniform": 61,
+      "endpoint": 1,
+      "low": 69
+    },
+    "m8": 14,
+    "m9": 9,
+    "m12": 4,
+    "historical_missing_layers_reconstructed": 189,
+    "required_reconstructed_layers": 158
+  },
+  "theoretical_bounds": {
+    "3": 4,
+    "4": 3,
+    "5": 11,
+    "7": 71,
+    "8": 215,
+    "9": 198,
+    "11": 10254,
+    "12": 37,
+    "15": 848,
+    "20": 1154
+  },
+  "manageable_bounds": {
+    "3": 2,
+    "4": 2,
+    "5": 6,
+    "7": 44,
+    "8": 2,
+    "9": 2,
+    "11": 12,
+    "12": 2,
+    "15": 2,
+    "20": 2
+  },
+  "commands": {
+    "old_z11": "python z11_historical/verify_all.py",
+    "high_z11": "python z11_high/rebuild_high_layers.py",
+    "endpoint_z11": "python z11_high/endpoint.py",
+    "small_theory": "python finite_layers/theory_small.py",
+    "finite_layers": "python finite_layers/rebuild_layers.py --m <8|9|11|12>",
+    "degree_eight_theory": "python degree_eight/verify_degree_eight_theory.py",
+    "degree_eight_descent_terminal": "python degree_eight/verify_results.py",
+    "Groenewegen_comparison": "python degree_eight/verify_family_gro.py"
+  },
+  "replay_mode": "python verify_all.py (full); --coverage-only checks saved summaries only",
+  "mathematical_dependencies": "README.md",
+  "status": "v2.45 full Ubuntu replay retained; v2.46 targeted conductor-nine theory/descent and comparison replay, coverage and checksum checks. Full new unified replay and independent implementation not yet performed.",
+  "ubuntu_replay": {
+    "file": "logs/ubuntu_full_replay.log",
+    "python": "3.14",
+    "sha256": "5eeaeba827a661cc2bdfa9db6057bea8a1405c60add3d0f36b62e266be7ba1bc",
+    "last_line": "PASS: all computational components in this manifest replayed; mathematical prerequisites remain those stated in README.md and manuscript.",
+    "scope": "v2.45, Q_9=1504, full 40-layer conductor-nine witnesses retained in historical_v245"
+  },
+  "proof_locations": {
+    "theoretical_bounds": "manuscript Section 3; Supplement S1, S4",
+    "descent": "manuscript Section 4; Supplement S2, S4",
+    "terminal": "manuscript Sections 4 and 5; Supplement S3",
+    "z11_endpoint": "z11_high/endpoint.py and endpoint_witness.json"
+  },
+  "v246_replay": {
+    "file": "logs/v246_targeted_replay.log",
+    "scope": "conductor-nine theory and descent, all Groenewegen comparisons",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "sha256": "633d4aa8bbd69a595321c32cf12150955a6150f484f64cf78ec0b76cf67ee32b"
+  }
+}

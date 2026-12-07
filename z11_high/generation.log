@@ -1,0 +1,5 @@
+C8 replacement: PASS 20736 cells 331776 vertices; G_max <= 1.761152055767 < 177/100
+Uniform arithmetic cutoff: PASS at q >= 4957
+PASS: proved individual norm layers: 61 prime ideals: 610 prime-index tests: 227
+UNCERTIFIED high layers: [10253]
+Remaining layers in [12,10254): 70 prime ideals: 670

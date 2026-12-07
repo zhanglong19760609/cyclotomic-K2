@@ -1,0 +1,38 @@
+COVER 5 4 cells G upper 1.118033988752 G used 9/8
+ARITHMETIC 5 PASS Q 11
+TAIL 5 from 21 until 4096 intervals 18 analytic thereafter
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+RESIDUE 5 2 orbits 4 prime-index requirements
+THEORY VERIFIED 5 Q 11 B_res 11
+COVER 7 16 cells G upper 1.390319349657104 G used 7/5
+ARITHMETIC 7 PASS Q 71
+TAIL 7 from 626 until 262144 intervals 25 analytic thereafter
+RESIDUE 7 16 orbits 49 prime-index requirements
+THEORY VERIFIED 7 Q 71 B_res 71
+COVER 8 4 cells G upper 1.414213562376 G used 283/200
+ARITHMETIC 8 PASS Q 215
+TAIL 8 from 215 until 4096 intervals 11 analytic thereafter
+RESIDUE 8 0 orbits 0 prime-index requirements
+THEORY VERIFIED 8 Q 215 B_res 215
+COVER 9 16 cells G upper 1.663541895951933 G used 17/10
+ARITHMETIC 9 PASS Q 1504
+TAIL 9 from 3149 until 262144 intervals 11 analytic thereafter
+RESIDUE 9 70 orbits 211 prime-index requirements
+THEORY VERIFIED 9 Q 1504 B_res 182
+COVER 12 4 cells G upper 1.224744871394 G used 49/40
+ARITHMETIC 12 PASS Q 37
+TAIL 12 from 37 until 4096 intervals 15 analytic thereafter
+RESIDUE 12 0 orbits 0 prime-index requirements
+THEORY VERIFIED 12 Q 37 B_res 37

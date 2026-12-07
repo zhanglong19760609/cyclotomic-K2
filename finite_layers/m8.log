@@ -1,0 +1,56 @@
+INVENTORY 8 2 1
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+INVENTORY 8 9 2
+INVENTORY 8 17 4
+INVENTORY 8 25 2
+INVENTORY 8 41 4
+INVENTORY 8 49 2
+INVENTORY 8 73 4
+INVENTORY 8 89 4
+INVENTORY 8 97 4
+INVENTORY 8 113 4
+INVENTORY 8 121 2
+INVENTORY 8 137 4
+INVENTORY 8 169 2
+INVENTORY 8 193 4
+LAYER 8 193 PASS
+LAYER 8 169 PASS
+LAYER 8 137 PASS
+LAYER 8 121 PASS
+LAYER 8 113 PASS
+LAYER 8 97 PASS
+LAYER 8 89 PASS
+LAYER 8 73 PASS
+LAYER 8 49 PASS
+LAYER 8 41 PASS
+LAYER 8 25 PASS
+LAYER 8 17 PASS
+LAYER 8 9 PASS
+LAYER 8 2 PASS
+VERIFIED LAYER 8 193
+VERIFIED LAYER 8 169
+VERIFIED LAYER 8 137
+VERIFIED LAYER 8 121
+VERIFIED LAYER 8 113
+VERIFIED LAYER 8 97
+VERIFIED LAYER 8 89
+VERIFIED LAYER 8 73
+VERIFIED LAYER 8 49
+VERIFIED LAYER 8 41
+VERIFIED LAYER 8 25
+VERIFIED LAYER 8 17
+VERIFIED LAYER 8 9
+VERIFIED LAYER 8 2
+REPLAY SUMMARY 8 certified 14 of 14 cycles 1912 unresolved [] conditional manageable bound 2

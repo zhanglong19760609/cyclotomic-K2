@@ -1,0 +1,53 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+SymPy 1.14.0 NumPy 2.3.5
+COVER 9 16 cells G upper 1.663541895951933 G used 17/10
+ARITHMETIC 9 PASS Q 198
+TAIL 9 from 3149 until 262144 intervals 11 analytic thereafter
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+RESIDUE 9 70 orbits 211 prime-index requirements
+THEORY VERIFIED 9 Q 198 B_res 182
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 9 181
+VERIFIED LAYER 9 163
+VERIFIED LAYER 9 127
+VERIFIED LAYER 9 109
+VERIFIED LAYER 9 73
+VERIFIED LAYER 9 64
+VERIFIED LAYER 9 37
+VERIFIED LAYER 9 19
+VERIFIED LAYER 9 3
+REPLAY SUMMARY 9 certified 9 of 9 cycles 1838 unresolved [] conditional manageable bound 2
+3 Gro 20 Q 4 ratio 5.0
+4 Gro 26 Q 3 ratio 8.6667
+5 Gro 986 Q 11 ratio 89.6364
+7 Gro 113156 Q 71 ratio 1593.7465
+8 Gro 2019 Q 215 ratio 9.3907
+9 Gro 132519 Q 198 ratio 669.2879
+11 Gro 7474790591 Q 10254 ratio 728963.389
+12 Gro 1136 Q 37 ratio 30.7027
+15 Gro 6146368 Q 848 ratio 7248.0755
+20 Gro 19425557 Q 1154 ratio 16833.2383

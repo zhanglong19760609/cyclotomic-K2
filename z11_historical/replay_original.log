@@ -1,0 +1,6 @@
+PASS: C2 alternative, C9/C10 arithmetic, Tables 5/6 inventories. No C8, C7 or layer relations verified by this script.
+Tail intervals: 47 elapsed: 0.016
+PASS: 22515 orbit records, 97240 prime-index requirements; seconds 1.113
+PASS: 4096 boxes, 65536 vertices; max vertex value <= 1.840552270076; seconds 0.538
+PASS: 22 exact Steinberg identities; SNF 1^15,50; Y45 generates quotient
+PASS: all independent replacement components. NOT VERIFIED: complete descent and other-field theoretical inputs.

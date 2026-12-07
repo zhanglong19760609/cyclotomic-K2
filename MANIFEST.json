@@ -1,0 +1,305 @@
+{
+  "manuscript": "tame_kernel_full_v2_53",
+  "kind": "computational companion archive",
+  "coverage": {
+    "z11": {
+      "uniform": 61,
+      "endpoint": 1,
+      "low": 69
+    },
+    "m8": 14,
+    "m9": 9,
+    "m12": 4,
+    "historical_missing_layers_reconstructed": 189,
+    "required_reconstructed_layers": 158,
+    "m15": 23,
+    "m20": 28,
+    "m15_top": 8,
+    "m15_low": 15,
+    "m20_top": 7,
+    "m20_low": 21,
+    "total_fixed_descent_layers": 209
+  },
+  "theoretical_bounds": {
+    "3": 4,
+    "4": 3,
+    "5": 11,
+    "7": 71,
+    "8": 215,
+    "9": 198,
+    "11": 10254,
+    "12": 37,
+    "15": 848,
+    "20": 1154
+  },
+  "manageable_bounds": {
+    "3": 2,
+    "4": 2,
+    "5": 6,
+    "7": 44,
+    "8": 2,
+    "9": 2,
+    "11": 12,
+    "12": 2,
+    "15": 2,
+    "20": 2
+  },
+  "commands": {
+    "unified": {
+      "cwd": ".",
+      "argv": [
+        "python",
+        "verify_all.py"
+      ]
+    },
+    "coverage_only": {
+      "cwd": ".",
+      "argv": [
+        "python",
+        "verify_all.py",
+        "--coverage-only"
+      ]
+    },
+    "components": [
+      {
+        "cwd": "z11_historical",
+        "argv": [
+          "python",
+          "verify_all.py"
+        ]
+      },
+      {
+        "cwd": "z11_high",
+        "argv": [
+          "python",
+          "rebuild_high_layers.py"
+        ]
+      },
+      {
+        "cwd": "z11_high",
+        "argv": [
+          "python",
+          "endpoint.py"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "theory_small.py"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "8"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "9"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "12"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "23",
+          "--verify-max",
+          "2069"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "2113",
+          "--verify-max",
+          "2861"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "2927",
+          "--verify-max",
+          "3323"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "3389",
+          "--verify-max",
+          "3917"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "4027",
+          "--verify-max",
+          "4621"
+        ]
+      },
+      {
+        "cwd": "finite_layers",
+        "argv": [
+          "python",
+          "rebuild_layers.py",
+          "--m",
+          "11",
+          "--verify-min",
+          "4643",
+          "--verify-max",
+          "4951"
+        ]
+      },
+      {
+        "cwd": "degree_eight",
+        "argv": [
+          "python",
+          "verify_degree_eight_theory.py",
+          "--m",
+          "15"
+        ]
+      },
+      {
+        "cwd": "degree_eight",
+        "argv": [
+          "python",
+          "verify_degree_eight_theory.py",
+          "--m",
+          "20"
+        ]
+      },
+      {
+        "cwd": "degree_eight",
+        "argv": [
+          "python",
+          "verify_results.py"
+        ]
+      },
+      {
+        "cwd": "degree_eight",
+        "argv": [
+          "python",
+          "verify_family_gro.py"
+        ]
+      }
+    ]
+  },
+  "replay_mode": "python verify_all.py (full); --coverage-only checks saved summaries only",
+  "mathematical_dependencies": "README.md",
+  "status": "v2.45 full Ubuntu replay; v2.46 targeted replay; v2.53 successful component audit (not a single uninterrupted unified replay); no new independent implementation.",
+  "ubuntu_replay": {
+    "file": "logs/ubuntu_full_replay.log",
+    "python": "3.14",
+    "sha256": "3a0d65eadf6b152f4199401424b87fe86ff8fe68d5822efad5a1aea6a9cc458b",
+    "last_line": "PASS: all computational components in this manifest replayed; mathematical prerequisites remain those stated in README.md and manuscript.",
+    "scope": "v2.45, Q_9=1504, full 40-layer conductor-nine witnesses retained in historical_v245",
+    "original_sha256": "5eeaeba827a661cc2bdfa9db6057bea8a1405c60add3d0f36b62e266be7ba1bc",
+    "public_copy_redaction": "10 local workspace prefix occurrences replaced by [local-workspace]; no mathematical output changed"
+  },
+  "proof_locations": {
+    "theoretical_bounds": "manuscript Section 3; Supplement S1, S4",
+    "descent": "manuscript Section 4; Supplement S2, S4",
+    "terminal": "manuscript Section 5; Supplement S3 and S4",
+    "z11_endpoint": "z11_high/endpoint.py and endpoint_witness.json",
+    "supplement": "docs/supplement_v253.pdf",
+    "groenewegen_comparison": "manuscript Section 3.4, Table 4; degree_eight/verify_family_gro.py"
+  },
+  "v246_replay": {
+    "file": "logs/v246_targeted_replay.log",
+    "scope": "conductor-nine theory and descent, all Groenewegen comparisons",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "sha256": "633d4aa8bbd69a595321c32cf12150955a6150f484f64cf78ec0b76cf67ee32b"
+  },
+  "release_status": "GitHub release candidate; URL and license not assigned",
+  "source_archive_sha256": "019c94e28eb356586875eaa5042dc8e5bf8ef13fe93a4a95faacb9e4c769b668",
+  "manuscript_source_sha256": "588807cf26554a4e853e239bfc45ff48f2d4cd3c0840ff3cbf88b0d1fbe84aa9",
+  "v253_component_audit": {
+    "file": "logs/v253_component_audit.txt",
+    "sha256": "f1f9c73e71fd1438836e3d2fc140866efe4bd2af506003e6249e796e010e91e2",
+    "scope": "All arithmetic stages reported successful in separate invocations; final coverage-only check; no new uninterrupted full run; mathematical prerequisites not audited by this log."
+  },
+  "finite_descent_files": {
+    "8": [
+      "finite_layers/layers_8.json"
+    ],
+    "9": [
+      "finite_layers/layers_9.json"
+    ],
+    "12": [
+      "finite_layers/layers_12.json"
+    ],
+    "11": [
+      "z11_high/high_layer_witnesses.json",
+      "z11_high/endpoint_witness.json",
+      "finite_layers/layers_11.json"
+    ],
+    "15": [
+      "degree_eight/top_layers_15.json",
+      "degree_eight/full_layers_15.json"
+    ],
+    "20": [
+      "degree_eight/top_layers_20.json",
+      "degree_eight/full_layers_20.json"
+    ]
+  },
+  "terminal_files": {
+    "11": [
+      "z11_historical/terminal_alternative.json",
+      "z11_historical/replay_terminal.py"
+    ],
+    "15": [
+      "degree_eight/terminal_15.json",
+      "degree_eight/verify_results.py"
+    ],
+    "20": [
+      "degree_eight/terminal_20.json",
+      "degree_eight/verify_results.py"
+    ]
+  }
+}

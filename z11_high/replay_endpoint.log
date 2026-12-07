@@ -1,0 +1,4 @@
+PASS endpoint 10253 reps 10252 cycles 10252 multipliers 3
+real 2.38
+user 2.48
+sys 0.32

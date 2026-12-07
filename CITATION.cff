@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the companion manuscript and the exact release of these certificates."
+title: "Tame-kernel computation certificates for cyclotomic fields satisfying Lenstra's norm-Euclidean criterion"
+authors:
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Xu
+    given-names: Kejian
+version: "2.53-rc1"
+type: software

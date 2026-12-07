@@ -1,0 +1,42 @@
+{
+  "11": {
+    "Q": 10254,
+    "B": 12,
+    "layers": 131,
+    "prime_ideals": 1280,
+    "low_cycles": 434269,
+    "endpoint_cycles": 10252,
+    "high_generation_index_tests": 227
+  },
+  "8": {
+    "Q": 215,
+    "B": 2,
+    "layers": 14,
+    "prime_ideals": 43,
+    "cycles": 1912
+  },
+  "9": {
+    "Q": 198,
+    "B": 2,
+    "layers": 9,
+    "prime_ideals": 44,
+    "cycles": 1838
+  },
+  "12": {
+    "Q": 37,
+    "B": 2,
+    "layers": 4,
+    "prime_ideals": 8,
+    "cycles": 83
+  },
+  "5": {
+    "Q": 11,
+    "B": 6,
+    "layers": 0
+  },
+  "7": {
+    "Q": 71,
+    "B": 44,
+    "layers": 0
+  }
+}

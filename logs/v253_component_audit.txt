@@ -1,0 +1,503 @@
+CERTIFICATE PACKAGE AUDIT AGAINST MANUSCRIPT v2.53
+
+Input ZIP SHA256: 019c94e28eb356586875eaa5042dc8e5bf8ef13fe93a4a95faacb9e4c769b668
+Environment: Python 3.13.5, SymPy 1.14.0. Original archive unchanged.
+ZIP CRC: PASS; 107 files; 65 root checksum entries passed.
+Fresh component replay: all listed unified verifier arithmetic stages reached successful completion, using separate invocations and six low-layer batches. The first unified invocation was stopped by a 14-second audit timeout after the small-field theory outputs; it did not return the final unified PASS. Two parallel low-layer batches reached a 17-second timeout and were subsequently rerun successfully. No arithmetic assertion failure observed.
+Mathematical prerequisites, independent implementation and Supplement S1-S4 are outside this replay. The uploaded archive contains no standalone supplement.
+Final coverage-only recheck: PASS (131+14+9+4=158 layers); degree-eight coverage separately verified (23+28).
+
+
+===== full_replay.log =====
+PACKAGE CHECKSUMS PASS
+
+RUN z11_historical verify_all.py
+PASS: C2 alternative, C9/C10 arithmetic, Tables 5/6 inventories. No C8, C7 or layer relations verified by this script.
+Tail intervals: 47 elapsed: 0.012
+PASS: 22515 orbit records, 97240 prime-index requirements; seconds 0.999
+PASS: 4096 boxes, 65536 vertices; max vertex value <= 1.840552270076; seconds 0.471
+PASS: 22 exact Steinberg identities; SNF 1^15,50; Y45 generates quotient
+PASS: all independent replacement components. NOT VERIFIED: complete descent and other-field theoretical inputs.
+
+RUN z11_high rebuild_high_layers.py
+C8 replacement: PASS 20736 cells 331776 vertices; G_max <= 1.761152055767 < 177/100
+Uniform arithmetic cutoff: PASS at q >= 4957
+PASS: proved individual norm layers: 61 prime ideals: 610 prime-index tests: 227
+UNCERTIFIED high layers: [10253]
+Remaining layers in [12,10254): 70 prime ideals: 670
+
+RUN z11_high endpoint.py
+PASS endpoint 10253 reps 10252 cycles 10252 multipliers 3
+
+RUN finite_layers theory_small.py
+COVER 5 4 cells G upper 1.118033988752 G used 9/8
+ARITHMETIC 5 PASS Q 11
+TAIL 5 from 21 until 4096 intervals 18 analytic thereafter
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+RESIDUE 5 2 orbits 4 prime-index requirements
+THEORY VERIFIED 5 Q 11 B_res 11
+COVER 7 16 cells G upper 1.390319349657104 G used 7/5
+ARITHMETIC 7 PASS Q 71
+TAIL 7 from 626 until 262144 intervals 25 analytic thereafter
+RESIDUE 7 16 orbits 49 prime-index requirements
+THEORY VERIFIED 7 Q 71 B_res 71
+COVER 8 4 cells G upper 1.414213562376 G used 283/200
+ARITHMETIC 8 PASS Q 215
+TAIL 8 from 215 until 4096 intervals 11 analytic thereafter
+RESIDUE 8 0 orbits 0 prime-index requirements
+THEORY VERIFIED 8 Q 215 B_res 215
+COVER 9 16 cells G upper 1.663541895951933 G used 17/10
+ARITHMETIC 9 PASS Q 198
+TAIL 9 from 3149 until 262144 intervals 11 analytic thereafter
+RESIDUE 9 70 orbits 211 prime-index requirements
+THEORY VERIFIED 9 Q 198 B_res 182
+COVER 12 4 cells G upper 1.224744871394 G used 49/40
+ARITHMETIC 12 PASS Q 37
+TAIL 12 from 37 until 4096 intervals 15 analytic thereafter
+RESIDUE 12 0 orbits 0 prime-index requirements
+THEORY VERIFIED 12 Q 37 B_res 37
+
+
+===== theory_small.log =====
+COVER 5 4 cells G upper 1.118033988752 G used 9/8
+ARITHMETIC 5 PASS Q 11
+TAIL 5 from 21 until 4096 intervals 18 analytic thereafter
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+RESIDUE 5 2 orbits 4 prime-index requirements
+THEORY VERIFIED 5 Q 11 B_res 11
+COVER 7 16 cells G upper 1.390319349657104 G used 7/5
+ARITHMETIC 7 PASS Q 71
+TAIL 7 from 626 until 262144 intervals 25 analytic thereafter
+RESIDUE 7 16 orbits 49 prime-index requirements
+THEORY VERIFIED 7 Q 71 B_res 71
+COVER 8 4 cells G upper 1.414213562376 G used 283/200
+ARITHMETIC 8 PASS Q 215
+TAIL 8 from 215 until 4096 intervals 11 analytic thereafter
+RESIDUE 8 0 orbits 0 prime-index requirements
+THEORY VERIFIED 8 Q 215 B_res 215
+COVER 9 16 cells G upper 1.663541895951933 G used 17/10
+ARITHMETIC 9 PASS Q 198
+TAIL 9 from 3149 until 262144 intervals 11 analytic thereafter
+RESIDUE 9 70 orbits 211 prime-index requirements
+THEORY VERIFIED 9 Q 198 B_res 182
+COVER 12 4 cells G upper 1.224744871394 G used 49/40
+ARITHMETIC 12 PASS Q 37
+TAIL 12 from 37 until 4096 intervals 15 analytic thereafter
+RESIDUE 12 0 orbits 0 prime-index requirements
+THEORY VERIFIED 12 Q 37 B_res 37
+
+
+===== replay_m8.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 8 193
+VERIFIED LAYER 8 169
+VERIFIED LAYER 8 137
+VERIFIED LAYER 8 121
+VERIFIED LAYER 8 113
+VERIFIED LAYER 8 97
+VERIFIED LAYER 8 89
+VERIFIED LAYER 8 73
+VERIFIED LAYER 8 49
+VERIFIED LAYER 8 41
+VERIFIED LAYER 8 25
+VERIFIED LAYER 8 17
+VERIFIED LAYER 8 9
+VERIFIED LAYER 8 2
+REPLAY SUMMARY 8 certified 14 of 14 cycles 1912 unresolved [] conditional manageable bound 2
+
+
+===== replay_m9.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 9 181
+VERIFIED LAYER 9 163
+VERIFIED LAYER 9 127
+VERIFIED LAYER 9 109
+VERIFIED LAYER 9 73
+VERIFIED LAYER 9 64
+VERIFIED LAYER 9 37
+VERIFIED LAYER 9 19
+VERIFIED LAYER 9 3
+REPLAY SUMMARY 9 certified 9 of 9 cycles 1838 unresolved [] conditional manageable bound 2
+
+
+===== replay_m12.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 12 25
+VERIFIED LAYER 12 13
+VERIFIED LAYER 12 9
+VERIFIED LAYER 12 4
+REPLAY SUMMARY 12 certified 4 of 4 cycles 83 unresolved [] conditional manageable bound 2
+
+
+===== low11_first.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 2069
+VERIFIED LAYER 11 2003
+VERIFIED LAYER 11 1871
+VERIFIED LAYER 11 1849
+VERIFIED LAYER 11 1783
+VERIFIED LAYER 11 1607
+VERIFIED LAYER 11 1453
+VERIFIED LAYER 11 1409
+VERIFIED LAYER 11 1321
+VERIFIED LAYER 11 1277
+VERIFIED LAYER 11 1123
+VERIFIED LAYER 11 1024
+VERIFIED LAYER 11 1013
+VERIFIED LAYER 11 991
+VERIFIED LAYER 11 947
+VERIFIED LAYER 11 881
+VERIFIED LAYER 11 859
+VERIFIED LAYER 11 727
+VERIFIED LAYER 11 683
+VERIFIED LAYER 11 661
+VERIFIED LAYER 11 617
+VERIFIED LAYER 11 463
+VERIFIED LAYER 11 419
+VERIFIED LAYER 11 397
+VERIFIED LAYER 11 353
+VERIFIED LAYER 11 331
+VERIFIED LAYER 11 243
+VERIFIED LAYER 11 199
+VERIFIED LAYER 11 89
+VERIFIED LAYER 11 67
+VERIFIED LAYER 11 23
+REPLAY SUMMARY 11 certified 31 of 69 cycles 80465 unresolved [2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+
+===== low11_2113_2861.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 2861
+VERIFIED LAYER 11 2729
+VERIFIED LAYER 11 2707
+VERIFIED LAYER 11 2663
+VERIFIED LAYER 11 2531
+VERIFIED LAYER 11 2399
+VERIFIED LAYER 11 2377
+VERIFIED LAYER 11 2333
+VERIFIED LAYER 11 2311
+VERIFIED LAYER 11 2267
+VERIFIED LAYER 11 2179
+VERIFIED LAYER 11 2113
+REPLAY SUMMARY 11 certified 12 of 69 cycles 78430 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+
+===== low11_2927_3323_retry.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 3323
+VERIFIED LAYER 11 3301
+VERIFIED LAYER 11 3257
+VERIFIED LAYER 11 3191
+VERIFIED LAYER 11 3169
+VERIFIED LAYER 11 3125
+VERIFIED LAYER 11 3037
+VERIFIED LAYER 11 2971
+VERIFIED LAYER 11 2927
+REPLAY SUMMARY 11 certified 9 of 69 cycles 84876 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+
+===== low11_3389_3917.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 3917
+VERIFIED LAYER 11 3851
+VERIFIED LAYER 11 3719
+VERIFIED LAYER 11 3697
+VERIFIED LAYER 11 3631
+VERIFIED LAYER 11 3499
+VERIFIED LAYER 11 3433
+VERIFIED LAYER 11 3389
+REPLAY SUMMARY 11 certified 8 of 69 cycles 72754 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952
+
+
+===== low11_4027_4621_retry.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 4621
+VERIFIED LAYER 11 4423
+VERIFIED LAYER 11 4357
+VERIFIED LAYER 11 4159
+VERIFIED LAYER 11 4093
+VERIFIED LAYER 11 4049
+VERIFIED LAYER 11 4027
+REPLAY SUMMARY 11 certified 7 of 69 cycles 84018 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4643, 4951] conditional manageable bound 4952
+
+
+===== low11_4643_4951.log =====
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 4951
+VERIFIED LAYER 11 4643
+REPLAY SUMMARY 11 certified 2 of 69 cycles 33726 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2113, 2179, 2267, 2311, 2333, 2377, 2399, 2531, 2663, 2707, 2729, 2861, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621] conditional manageable bound 4622
+
+
+===== theory15.log =====
+units 15 det interval -0.5854218444396321 -0.5808759673521697 G upper 5.077036548492974 G chosen 7
+residue 15 B_res 46150 total points 359821
+finite check 15 range 848 46150 records 581 witnesses 2434 failures []
+DEGREE EIGHT THEORY VERIFIED 15 Q 848
+
+
+===== theory20.log =====
+units 20 det interval -0.9297029124300923 -0.9234255224372284 G upper 6.049599225854776 G chosen 7
+residue 20 B_res 90085 total points 177621
+finite check 20 range 1154 90085 records 1071 witnesses 4049 failures []
+DEGREE EIGHT THEORY VERIFIED 20 Q 1154
+
+
+===== degree8_results.log =====
+DESCENT VERIFIED 15 Q 848 B 2 layers 23 units 210
+TERMINAL VERIFIED 15 SNF [1, 1, 1, 1, 1, 1, 2] generator check
+DESCENT VERIFIED 20 Q 1154 B 2 layers 28 units 140
+TERMINAL VERIFIED 20 SNF [1, 1, 1, 1, 1, 1, 5] generator check
+
+
+===== Fresh coverage_report.json =====
+{
+  "11": {
+    "Q": 10254,
+    "B": 12,
+    "layers": 131,
+    "prime_ideals": 1280,
+    "low_cycles": 434269,
+    "endpoint_cycles": 10252,
+    "high_generation_index_tests": 227
+  },
+  "8": {
+    "Q": 215,
+    "B": 2,
+    "layers": 14,
+    "prime_ideals": 43,
+    "cycles": 1912
+  },
+  "9": {
+    "Q": 198,
+    "B": 2,
+    "layers": 9,
+    "prime_ideals": 44,
+    "cycles": 1838
+  },
+  "12": {
+    "Q": 37,
+    "B": 2,
+    "layers": 4,
+    "prime_ideals": 8,
+    "cycles": 83
+  },
+  "5": {
+    "Q": 11,
+    "B": 6,
+    "layers": 0
+  },
+  "7": {
+    "Q": 71,
+    "B": 44,
+    "layers": 0
+  }
+}
+
+
+===== Source MANIFEST.json =====
+{
+  "manuscript": "CM_tame_kernel_full_v2_46",
+  "kind": "replacement computational certificate archive",
+  "coverage": {
+    "z11": {
+      "uniform": 61,
+      "endpoint": 1,
+      "low": 69
+    },
+    "m8": 14,
+    "m9": 9,
+    "m12": 4,
+    "historical_missing_layers_reconstructed": 189,
+    "required_reconstructed_layers": 158
+  },
+  "theoretical_bounds": {
+    "3": 4,
+    "4": 3,
+    "5": 11,
+    "7": 71,
+    "8": 215,
+    "9": 198,
+    "11": 10254,
+    "12": 37,
+    "15": 848,
+    "20": 1154
+  },
+  "manageable_bounds": {
+    "3": 2,
+    "4": 2,
+    "5": 6,
+    "7": 44,
+    "8": 2,
+    "9": 2,
+    "11": 12,
+    "12": 2,
+    "15": 2,
+    "20": 2
+  },
+  "commands": {
+    "old_z11": "python z11_historical/verify_all.py",
+    "high_z11": "python z11_high/rebuild_high_layers.py",
+    "endpoint_z11": "python z11_high/endpoint.py",
+    "small_theory": "python finite_layers/theory_small.py",
+    "finite_layers": "python finite_layers/rebuild_layers.py --m <8|9|11|12>",
+    "degree_eight_theory": "python degree_eight/verify_degree_eight_theory.py",
+    "degree_eight_descent_terminal": "python degree_eight/verify_results.py",
+    "Groenewegen_comparison": "python degree_eight/verify_family_gro.py"
+  },
+  "replay_mode": "python verify_all.py (full); --coverage-only checks saved summaries only",
+  "mathematical_dependencies": "README.md",
+  "status": "v2.45 full Ubuntu replay retained; v2.46 targeted conductor-nine theory/descent and comparison replay, coverage and checksum checks. Full new unified replay and independent implementation not yet performed.",
+  "ubuntu_replay": {
+    "file": "logs/ubuntu_full_replay.log",
+    "python": "3.14",
+    "sha256": "5eeaeba827a661cc2bdfa9db6057bea8a1405c60add3d0f36b62e266be7ba1bc",
+    "last_line": "PASS: all computational components in this manifest replayed; mathematical prerequisites remain those stated in README.md and manuscript.",
+    "scope": "v2.45, Q_9=1504, full 40-layer conductor-nine witnesses retained in historical_v245"
+  },
+  "proof_locations": {
+    "theoretical_bounds": "manuscript Section 3; Supplement S1, S4",
+    "descent": "manuscript Section 4; Supplement S2, S4",
+    "terminal": "manuscript Sections 4 and 5; Supplement S3",
+    "z11_endpoint": "z11_high/endpoint.py and endpoint_witness.json"
+  },
+  "v246_replay": {
+    "file": "logs/v246_targeted_replay.log",
+    "scope": "conductor-nine theory and descent, all Groenewegen comparisons",
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "numpy": "2.3.5",
+    "sha256": "633d4aa8bbd69a595321c32cf12150955a6150f484f64cf78ec0b76cf67ee32b"
+  }
+}

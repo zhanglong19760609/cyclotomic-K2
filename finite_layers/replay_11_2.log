@@ -1,0 +1,26 @@
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+VERIFIED LAYER 11 2861
+VERIFIED LAYER 11 2729
+VERIFIED LAYER 11 2707
+VERIFIED LAYER 11 2663
+VERIFIED LAYER 11 2531
+VERIFIED LAYER 11 2399
+VERIFIED LAYER 11 2377
+VERIFIED LAYER 11 2333
+VERIFIED LAYER 11 2311
+VERIFIED LAYER 11 2267
+VERIFIED LAYER 11 2179
+VERIFIED LAYER 11 2113
+REPLAY SUMMARY 11 certified 12 of 69 cycles 78430 unresolved [23, 67, 89, 199, 243, 331, 353, 397, 419, 463, 617, 661, 683, 727, 859, 881, 947, 991, 1013, 1024, 1123, 1277, 1321, 1409, 1453, 1607, 1783, 1849, 1871, 2003, 2069, 2927, 2971, 3037, 3125, 3169, 3191, 3257, 3301, 3323, 3389, 3433, 3499, 3631, 3697, 3719, 3851, 3917, 4027, 4049, 4093, 4159, 4357, 4423, 4621, 4643, 4951] conditional manageable bound 4952

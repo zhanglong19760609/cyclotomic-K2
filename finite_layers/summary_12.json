@@ -1,0 +1,14 @@
+{
+  "m": 12,
+  "Q": 37,
+  "lo": 2,
+  "certified_norms": [
+    4,
+    9,
+    13,
+    25
+  ],
+  "unresolved": [],
+  "conditional_B": 2,
+  "cycles": 83
+}

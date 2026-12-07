@@ -1,0 +1,3 @@
+# Versions recorded for the v2.46 targeted replay (Python 3.13.5).
+sympy==1.14.0
+numpy==2.3.5

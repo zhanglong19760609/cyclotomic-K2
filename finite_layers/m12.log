@@ -1,0 +1,26 @@
+INVENTORY 12 4 1
+INVENTORY 12 9 1
+/opt/pyvenv/lib/python3.13/site-packages/sympy/polys/polytools.py:6282: SymPyDeprecationWarning: 
+
+Ordered comparisons with modular integers are deprecated.
+
+            Use e.g. int(a) < int(b) instead of a < b.
+
+See https://docs.sympy.org/latest/explanation/active-deprecations.html#modularinteger-compare
+for details.
+
+This has been deprecated since SymPy version 1.13. It
+will be removed in a future version of SymPy.
+
+  return sorted(factors, key=key)
+INVENTORY 12 13 4
+INVENTORY 12 25 2
+LAYER 12 25 PASS
+LAYER 12 13 PASS
+LAYER 12 9 PASS
+LAYER 12 4 PASS
+VERIFIED LAYER 12 25
+VERIFIED LAYER 12 13
+VERIFIED LAYER 12 9
+VERIFIED LAYER 12 4
+REPLAY SUMMARY 12 certified 4 of 4 cycles 83 unresolved [] conditional manageable bound 2
